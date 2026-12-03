@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main()
+{
+    int totalseconds;
+    int hours;
+    int minutes;
+    int seconds;
+    scanf("%d", &totalseconds);
+
+    hours=totalseconds/3600;
+    minutes=(totalseconds%3600)/60;
+    
+seconds=totalseconds%60;
+
+    printf("%d hours %d minutes %d seconds", hours,minutes,seconds);
+}
